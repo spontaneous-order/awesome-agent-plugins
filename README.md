@@ -175,6 +175,8 @@ Developer links for marketplace discovery, installation, and authoring. The Agen
 
 ## 🔗 Aggregators
 
+- [Agent Plugins Directory](https://agentpluginsdirectory.com) - 999 Agent Plugins indexed from GitHub, each verified against the official 1.0.0 schema. Free [validator](https://agentpluginsdirectory.com/validator) for plugin.json/mcp.json, and the full dataset as [CC BY 4.0 JSON](https://agentpluginsdirectory.com/census.json).
+
 ## 🤝 Agreements & Coordination
 
 ## 🎨 Art & Culture
