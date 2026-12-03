@@ -243,6 +243,9 @@ Developer links for marketplace discovery, installation, and authoring. The Agen
 
 ## 🎥 Multimedia Processing
 
+- [Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin) — Official Global plugin for Claude Code and Agent Plugins 1.0.0, with image generation and editing, video generation, motion control, Elements, and task tracking. Its package includes a Streamable HTTP connection to the Global service. Version 1.4.0 · MIT · KLING AI Pte Ltd.
+- [Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn) — Official China plugin for Claude Code and Agent Plugins 1.0.0, with image generation and editing, video generation, motion control, Elements, and task tracking through the China service. It uses a separate Streamable HTTP connection and regional account. Version 1.3.3 · MIT · KLING AI Pte Ltd.
+
 ## 🖥️ OS Automation
 
 ## 🎙️ Podcasts
